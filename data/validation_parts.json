@@ -1,0 +1,236 @@
+{
+ "segment": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   61.0,
+   55.0,
+   29.1
+  ]
+ },
+ "socket_clip": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   22.0,
+   21.2,
+   3.0
+  ]
+ },
+ "spring_seat": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   7.6,
+   7.6,
+   5.5
+  ]
+ },
+ "tendon_guide": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   6.0,
+   4.3,
+   4.3
+  ]
+ },
+ "base_adapter": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   88.0,
+   87.8,
+   30.6
+  ]
+ },
+ "wrist_adapter_tapered": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   65.0,
+   62.0,
+   39.5
+  ]
+ },
+ "calibration_jig_half_4seg": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   80.0,
+   76.0,
+   37.9
+  ]
+ },
+ "gripper_palm": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   58.5,
+   52.9,
+   34.0
+  ]
+ },
+ "gripper_yoke": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   25.9,
+   23.1,
+   7.0
+  ]
+ },
+ "finger_proximal": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   46.0,
+   12.9,
+   12.0
+  ]
+ },
+ "finger_distal": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   38.0,
+   12.9,
+   5.6
+  ]
+ },
+ "finger_pad_proximal_TPU": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   21.0,
+   11.0,
+   5.0
+  ]
+ },
+ "finger_pad_distal_TPU": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   13.0,
+   6.6,
+   5.0
+  ]
+ },
+ "motor_spool": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   30.0,
+   29.9,
+   28.0
+  ]
+ },
+ "motor_mount_nema17": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   48.0,
+   46.0,
+   36.0
+  ]
+ },
+ "tensioner_body": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   52.0,
+   40.0,
+   24.0
+  ]
+ },
+ "tensioner_slider": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   16.0,
+   16.0,
+   15.0
+  ]
+ },
+ "servo_mount": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   60.0,
+   40.0,
+   29.0
+  ]
+ },
+ "servo_spool": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   28.0,
+   27.9,
+   11.6
+  ]
+ },
+ "base_tray": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   240.0,
+   240.0,
+   85.0
+  ]
+ },
+ "base_top_plate": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   240.0,
+   240.0,
+   4.0
+  ]
+ },
+ "maintenance_panel": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   160.0,
+   70.0,
+   3.0
+  ]
+ },
+ "cable_duct_60": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   60.0,
+   14.0,
+   10.0
+  ]
+ },
+ "cable_duct_40": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   40.0,
+   14.0,
+   10.0
+  ]
+ },
+ "joystick_enclosure": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   110.0,
+   70.0,
+   35.0
+  ]
+ },
+ "joystick_base_plate": {
+  "watertight": true,
+  "fits_245": true,
+  "extents": [
+   110.0,
+   70.0,
+   2.4
+  ]
+ }
+}

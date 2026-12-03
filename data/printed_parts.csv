@@ -1,0 +1,27 @@
+file,builder,subsystem,qty_medium,bbox_mm,watertight,fits_245,grams_each,material,layer_mm,walls,infill_pct,orientation,supports,notes
+segment,segment,arm,8,61.0 x 55.0 x 29.1,True,True,10.9,PLA,0.16,4,40,"socket down on the build plate (cup opening down), ball up",none,0.16 mm layers for a smooth ball; ream tendon holes 4.2 mm
+socket_clip,socket_clip,arm,9,22.0 x 21.2 x 3.0,True,True,0.4,PETG (springier than PLA),0.16,3,100,flat,none,
+spring_seat,spring_seat,arm,54,7.6 x 7.6 x 5.5,True,True,0.1,PLA,0.12,3,100,stub up,none,
+tendon_guide,tendon_guide,arm,24,6.0 x 4.3 x 4.3,True,True,0.1,PETG or use 4/2 mm PTFE tube cut to 6 mm,0.12,3,100,upright,none,0.25 mm nozzle recommended
+base_adapter,base_adapter,arm,1,88.0 x 87.8 x 30.6,True,True,35.2,PLA,0.16,4,50,flange down,none,
+wrist_adapter_tapered,wrist_adapter,arm,1,65.0 x 62.0 x 39.5,True,True,26.0,PLA,0.2,4,40,large (gripper) end down,"tree, inside the socket only",
+calibration_jig_half_4seg,calib_jig,arm,2,80.0 x 76.0 x 37.9,True,True,15.3,PLA,0.2,3,20,flat face down,none,
+gripper_palm,palm,gripper,1,58.5 x 52.9 x 34.0,True,True,13.4,PLA,0.2,4,40,bottom flange down,none,
+gripper_yoke,yoke,gripper,1,25.9 x 23.1 x 7.0,True,True,1.9,PLA,0.2,3,100,flat,none,
+finger_proximal,finger_proximal,gripper,3,46.0 x 12.9 x 12.0,True,True,3.1,PLA,0.2,4,50,on its side (pin holes vertical),none,
+finger_distal,finger_distal,gripper,3,38.0 x 12.9 x 5.6,True,True,1.3,PLA,0.2,4,50,on its side,none,
+finger_pad_proximal_TPU,finger_pad,gripper,3,21.0 x 11.0 x 5.0,True,True,0.6,"TPU 95A, or silicone cast",0.2,3,20,flat,none,
+finger_pad_distal_TPU,finger_pad,gripper,3,13.0 x 6.6 x 5.0,True,True,0.2,"TPU 95A, or silicone cast",0.2,3,20,flat,none,
+motor_spool,spool,drive,3,30.0 x 29.9 x 28.0,True,True,6.9,PLA,0.16,3,100,flange down,none,
+motor_mount_nema17,motor_mount,drive,3,48.0 x 46.0 x 36.0,True,True,13.0,PLA / PETG,0.2,4,50,base flat,none,
+tensioner_body,tensioner_body,drive,3,52.0 x 40.0 x 24.0,True,True,8.5,PLA / PETG,0.2,4,50,base flat,none,
+tensioner_slider,tensioner_slider,drive,3,16.0 x 16.0 x 15.0,True,True,3.1,PETG,0.2,3,100,flat,none,
+servo_mount,servo_mount,drive,1,60.0 x 40.0 x 29.0,True,True,13.9,PLA,0.2,3,40,base flat,none,
+servo_spool,servo_spool,drive,1,28.0 x 27.9 x 11.6,True,True,5.4,PLA,0.2,3,100,flange down,none,
+base_tray,base_tray,base,1,240.0 x 240.0 x 85.0,True,True,138.5,PLA,0.28,3,15,floor down,none,230 x 230 mm: needs a 235 mm+ bed; ~14 h
+base_top_plate,base_top,base,1,240.0 x 240.0 x 4.0,True,True,111.3,PLA,0.2,3,25,flat,none,
+maintenance_panel,maintenance_panel,base,2,160.0 x 70.0 x 3.0,True,True,13.6,PLA,0.2,3,20,flat,none,
+cable_duct_60,cable_duct,base,1,60.0 x 14.0 x 10.0,True,True,1.4,PLA,0.2,3,20,open side up,none,
+cable_duct_40,cable_duct,base,1,40.0 x 14.0 x 10.0,True,True,0.9,PLA,0.2,3,20,open side up,none,
+joystick_enclosure,joystick_box,joystick,1,110.0 x 70.0 x 35.0,True,True,20.8,PLA,0.2,3,20,top face down,none,
+joystick_base_plate,joystick_lid,joystick,1,110.0 x 70.0 x 2.4,True,True,9.1,PLA,0.2,3,20,flat,none,

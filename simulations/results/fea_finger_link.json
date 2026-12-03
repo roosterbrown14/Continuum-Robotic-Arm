@@ -1,0 +1,17 @@
+{
+ "model": "2-D plane stress, linear elastic, CST elements (scikit-fem)",
+ "nodes": 3562,
+ "elements": 6604,
+ "E_MPa": 2800.0,
+ "nu": 0.35,
+ "loads_N": {
+  "F_pad": 5.0,
+  "F_mid": 3.0,
+  "T_axial": 12.0
+ },
+ "max_von_mises_MPa": 2.04,
+ "max_von_mises_incl_supports_MPa": 2.04,
+ "max_displacement_mm": 0.0589,
+ "allowable_MPa": 20.0,
+ "safety_factor": 9.8
+}
