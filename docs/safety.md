@@ -18,10 +18,10 @@ gripper servo is not cut, so it keeps holding the object. Its command is frozen.
 ## Other protections
 
 * **Mechanical travel limits:**
-  * conical stops limit every joint to 15 deg;
+  * conical stops limit every joint to 15°;
   * a crimped stop bead on each tendon, 2 mm beyond the full-pull length, hits the tendon guide;
   * the spool flanges retain the tendon.
-* **Software limits:** bend clamped to the commanded limit (section 2 of `math.md`), step targets clamped to +-9000
+* **Software limits:** bend clamped to the commanded limit (section 2 of `math.md`), step targets clamped to ±9000
   steps, acceleration and speed limited.
 * **Slack / broken-tendon detection:** if a tension switch stays open for more than 0.3 s while running, the firmware
   faults and disables the drivers.
@@ -46,7 +46,7 @@ S = severity, O = occurrence, D = detection difficulty (1-5). RPN = S x O x D.
 | Tendon | fray / snap at a guide or knot | arm springs straight; tendons whip | 3 | 3 | 2 | 18 | flared guides, crimp terminations, SF 4, slack detection |
 | Tendon | jumps off the spool / idler | slack, position lost | 2 | 2 | 2 | 8 | spool flanges, idler slot, tension switch fault |
 | Ball socket | pops out under spring push when slack | segment separates | 3 | 2 | 2 | 12 | PETG lock clip, preload balanced by pretension |
-| Joint stop | wears, bend exceeds 15 deg | tendon over-travel | 2 | 2 | 3 | 12 | soft limits below the stop, inspection |
+| Joint stop | wears, bend exceeds 15° | tendon over-travel | 2 | 2 | 3 | 12 | soft limits below the stop, inspection |
 | PLA segment | creep / crack at the neck | play, misalignment | 2 | 2 | 3 | 12 | stresses < 3 MPa (analysis), 4 walls, 0.16 mm layers |
 | Stepper | missed steps (overload) | position drift | 2 | 3 | 3 | 18 | torque SF 1.5, re-calibrate, acceleration limits |
 | Firmware | stuck in a motion loop | uncontrolled motion | 3 | 1 | 2 | 6 | hardware E-stop pole cuts VMOT |

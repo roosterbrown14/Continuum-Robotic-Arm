@@ -2,7 +2,7 @@
 
 ## 1. Before first power-up
 
-1. **Driver current:** set the TMC2209 Vref for about 0.9 A RMS (Vref ~ 1.27 V on common modules; check your module's
+1. **Driver current:** set the TMC2209 Vref for about 0.9 A RMS (Vref about 1.27 V on common modules; check your module's
    formula). Set 1/16 microstepping with the shield jumpers (MS1/MS2 per the module's table).
 2. **Buck:** adjust to 6.0 V with no load before connecting the servo.
 3. **Motor direction:** with the tendons not yet wound, jog each motor (serial monitor) and check that positive steps

@@ -9,14 +9,14 @@ Print and test-fit one segment first ([printing-and-tolerances.md](printing-and-
 ## A. Base and drives
 
 1. Fit the rubber feet to the `base_tray`. Put the ballast (optional) in the centre pocket.
-2. Screw the three `motor_mount_nema17` brackets to the floor at 90 / 210 / 330 deg, 71 mm from the centre (layout:
-   `renders/base_internals.png`). Bolt a NEMA 17 to each with 4 x M3 x 8.
+2. Screw the three `motor_mount_nema17` brackets to the floor at 90 / 210 / 330°, 71 mm from the centre (layout:
+   `renders/base_internals.png`). Bolt a NEMA 17 to each with 4 x M3 × 8.
 3. Push a `motor_spool` onto each D-shaft, hub toward the motor, and tighten the M3 grub screw on the flat.
-4. Assemble three tensioners. Put a 623ZZ bearing on an M3 x 20 bolt in the `tensioner_slider`, drop the slider into the
+4. Assemble three tensioners. Put a 623ZZ bearing on an M3 × 20 bolt in the `tensioner_slider`, drop the slider into the
    `tensioner_body`, and add the 8 mm tensioner spring above it with the M3 adjuster screw. Screw a microswitch to the
    body side so the slider closes it at the set tension. Fix each tensioner 31 mm out from the centre on its tendon's
    radial line.
-5. Fit the gripper servo into the `servo_mount` (hanging by its ears) at 128 deg, 82 mm out. Screw the `servo_spool` to
+5. Fit the gripper servo into the `servo_mount` (hanging by its ears) at 128°, 82 mm out. Screw the `servo_spool` to
    the servo horn.
 6. Mount the Uno + CNC shield (front, on standoffs), the buck converter (set to 6.0 V first) and the `cable_duct`s.
    Wire everything per `electronics/` and fit the DC jack and joystick cable gland in the rear wall.
@@ -48,7 +48,7 @@ Print and test-fit one segment first ([printing-and-tolerances.md](printing-and-
 ## D. Gripper
 
 16. Pin the three `finger_proximal` links into the palm clevises and the `finger_distal` links into the proximals
-    (3 x 16 mm steel pins). Slide the TPU pads into the slots (a dot of CA glue).
+    (3 × 16 mm steel pins). Slide the TPU pads into the slots (a dot of CA glue).
 17. Hook an elastic band from each link's back hook to the palm or proximal link (finger return).
 18. Tie the three finger tendons to the `gripper_yoke` corners. Route each up through its palm channel and the inner
     channel of its finger, and anchor it in the distal cross-hole.

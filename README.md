@@ -1,6 +1,6 @@
 # Continuum Robotic Arm: modular tendon-driven arm with a 3-finger adaptive gripper
 
-A flexible robot arm made of identical, snap-together triangular segments. Three tendons, 120 deg apart, are driven by
+A flexible robot arm made of identical, snap-together triangular segments. Three tendons, 120° apart, are driven by
 three stepper motors in the base and bend the arm in any direction. A fourth motor (a servo in the base) closes an
 underactuated three-finger gripper through a Bowden cable running down the arm's neutral axis. Control is an Arduino Uno
 with a joystick, and there is a two-channel emergency stop.
@@ -21,17 +21,17 @@ with a joystick, and there is a two-channel emergency stop.
 |---|---|---|---|
 | Segments / joints | 4 / 5 | 8 / 9 | 12 / 13 |
 | Length, adapter to fingertips | 235 mm | 315 mm | 395 mm |
-| Bend range (commanded) | 71 deg | 128 deg | 160 deg |
+| Bend range (commanded) | 71° | 128° | 160° |
 | Max horizontal reach | 155 mm | 222 mm | 277 mm |
 | **Recommended safe payload** | **147 g** | **73 g** | **34 g** |
 | Model max payload | 293 g | 146 g | 67 g |
 | Repeatability / uncompensated accuracy | 0.9 / 2.6 mm | 2.9 / 24 mm | 7.2 / 93 mm |
 | Base tipping safety factor (rated load) | 45 | 13 | 13 |
-| Cost (purchased + filament, CAD) | ~$266 | ~$272 | ~$278 |
+| Cost (purchased + filament, CAD) | about $266 | about $272 | about $278 |
 
 Gripper:
-* fingertip force about 1.3 N per finger with the arm straight, 0.65 N at a 128 deg bend;
-* friction grasp of about 330 g (straight) and 160 g (128 deg);
+* fingertip force about 1.3 N per finger with the arm straight, 0.65 N at a 128° bend;
+* friction grasp of about 330 g (straight) and 160 g (128°);
 * opening about 60 mm.
 
 Adding segments buys bend range and reach but costs payload and accuracy steeply. The arm cannot be lengthened without
@@ -43,7 +43,7 @@ limit (16 segments: under 10 g payload). See `charts/segments_vs_payload_flexibi
   * one printed part: a triangular disc with a 14 mm ball on top and a slit socket underneath, locked with a PETG clip;
   * three flared tendon-guide bushings at r 26 mm;
   * three restoring springs (2 N/mm) at r 15 mm, giving an isotropic bending stiffness;
-  * 15 deg conical stop per joint.
+  * 15° conical stop per joint.
 * **Drive:** NEMA 17 + TMC2209 steppers (selected over geared DC motors and servos: `charts/actuator_comparison.png`).
   Each has a 6 mm spool and a spring-loaded idler that holds 8 N pretension; a microswitch on the idler provides the
   calibration reference and slack detection.

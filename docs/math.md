@@ -7,8 +7,8 @@ test `tests/test_firmware_math.py` compiles the header on the host and checks th
 
 * n joints (n = segments + 1: base adapter to segment 1, ..., last segment to the wrist adapter).
 * Each joint is a ball pivot midway across a gap g = 14 mm between the top face of one disc and the bottom face of the next.
-* Three tendons pass through every disc at radius r_t = 26 mm, at angles phi_A = 90 deg, phi_B = 210 deg,
-  phi_C = 330 deg. They are anchored in the wrist adapter and wound on spools (radius r_s = 6 mm) in the base.
+* Three tendons pass through every disc at radius r_t = 26 mm, at angles phi_A = 90°, phi_B = 210°,
+  phi_C = 330°. They are anchored in the wrist adapter and wound on spools (radius r_s = 6 mm) in the base.
 * A bend is described by two numbers: the **total bend angle theta** (sum of all joint tilts) and the **bend direction
   phi** (azimuth, measured from +x in the base plane).
 
@@ -31,14 +31,14 @@ phi    = atan2(jy, jx)
 Pushing the stick in a direction bends the arm toward that direction. How far it is pushed sets how much it bends
 (position control, not velocity control).
 
-`theta_max` is 95 % of the mechanical limit n x 15 deg. For the long arm it is also capped at 160 deg so the gripper
+`theta_max` is 95 % of the mechanical limit n x 15°. For the long arm it is also capped at 160° so the gripper
 cannot reach the base (see `analysis.theta_limits`):
 
 | Arm | Segments | Joints | Mechanical limit | Commanded limit |
 |---|---|---|---|---|
-| short | 4 | 5 | 75 deg | 71 deg |
-| medium | 8 | 9 | 135 deg | 128 deg |
-| long | 12 | 13 | 195 deg | 160 deg |
+| short | 4 | 5 | 75° | 71° |
+| medium | 8 | 9 | 135° | 128° |
+| long | 12 | 13 | 195° | 160° |
 
 The firmware rate-limits the bend **as a vector** b = theta (cos phi, sin phi), at 0.9 rad/s. When the stick is swept
 across the centre, the arm then passes smoothly through straight instead of swinging round at full bend.
@@ -82,10 +82,10 @@ dL_i ~= -r_t * theta * cos(phi_i - phi)
 
 Each tendon's length change is a cosine of the angle between the tendon and the bend direction. Bending toward tendon A
 shortens A by r_t theta and lengthens B and C by r_t theta / 2 each. With a 6 mm spool, one motor revolution changes a
-tendon by 37.7 mm. The medium arm at 128 deg needs about 58 mm on the inside tendon (about 1.5 turns).
+tendon by 37.7 mm. The medium arm at 128° needs about 58 mm on the inside tendon (about 1.5 turns).
 
 **Second-order slack.** In the exact form the three changes do not sum to zero: their sum is slightly negative and grows
-with theta^2 (`charts/tendon_displacement_vs_bend.png`). The firmware commands the exact lengths, and the spring
+with theta² (`charts/tendon_displacement_vs_bend.png`). The firmware commands the exact lengths, and the spring
 tensioners absorb what is left (model error, tendon stretch).
 
 ## 5. Inverse direction (for reference)
@@ -97,7 +97,7 @@ theta cos(phi) = -(2 / (3 r_t)) * sum_i dL_i cos(phi_i)
 theta sin(phi) = -(2 / (3 r_t)) * sum_i dL_i sin(phi_i)
 ```
 
-This works because the sums of cos^2 and sin^2 over three tendons 120 deg apart are each 3/2.
+This works because the sums of cos² and sin² over three tendons 120° apart are each 3/2.
 
 ## 6. Where the model is wrong (and by how much)
 
@@ -117,7 +117,7 @@ in the wrist) for closed-loop correction.
 For each joint, the moment the tendons must supply is the spring moment plus the moment of everything above that joint
 (gravity), taken about the pivot. With three pull-only tendons, two moment equations leave one free parameter: adding
 equal tension to all three changes almost nothing. The analysis picks the solution whose slackest tendon is at the 8 N
-pretension. In the worst direction (30 deg off a tendon) the largest tension is
+pretension. In the worst direction (30° off a tendon) the largest tension is
 
 ```
 T_max = T_pre + (2 / 3) * (M / r_t) * sqrt(3)  ~=  T_pre + 1.155 M / r_t

@@ -4,7 +4,7 @@
 
 * PLA for the structure, PETG for the clips and the tensioner sliders (springier, tougher), TPU 95A for the pads.
 * 0.4 mm nozzle, 0.2 mm layers unless noted. Segments and spools use 0.16 mm layers for a smooth ball and drum.
-* Printer must hold +-0.1 mm on holes. Print a segment first and test the fits below before printing the full set.
+* Printer must hold ±0.1 mm on holes. Print a segment first and test the fits below before printing the full set.
 
 Per-part settings (orientation, walls, infill, supports, grams) are in `data/printed_parts.csv` and the BOM. They come
 from the `PRINT` table in `armlib/cadparts.py`.
@@ -20,7 +20,7 @@ from the `PRINT` table in `armlib/cadparts.py`.
 | Spool on 5 mm D-shaft | 5.0 in 5.1 + D flat | 0.05 mm | slip + M3 grub screw | - |
 | Clevis / tongue | 12.7 gap for 12.0 link | 0.35 mm per side | running | - |
 | Base adapter spigot | 28.0 in 28.6 | 0.3 mm | locating | - |
-| Pad rail in slot | rail = slot - 0.4 | 0.2 mm per side | slide (glue for TPU) | - |
+| Pad rail in slot | rail = slot − 0.4 | 0.2 mm per side | slide (glue for TPU) | - |
 | Shaft holes, M3 | 3.4 clearance / 2.8 tap | - | - | - |
 
 ## Print orientation notes
@@ -28,7 +28,7 @@ from the `PRINT` table in `armlib/cadparts.py`.
 * **Segment:** socket (cup) down on the bed, ball up. The cup's 4 slits print vertically, and the sphere top needs no
   support at 0.16 mm layers.
 * **Fingers:** on their side, so the pin holes are vertical (round, strong across layers).
-* **Base tray:** 240 x 240 mm needs a 250 mm-class bed (it is within the 245 mm limit). About 14 h at 0.28 mm layers.
+* **Base tray:** 240 × 240 mm needs a 250 mm-class bed (it is within the 245 mm limit). About 14 h at 0.28 mm layers.
 * **Calibration jig:** flat face down, two halves per 4 segments.
 
 ## Hardware notes
